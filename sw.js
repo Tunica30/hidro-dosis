@@ -1,4 +1,4 @@
-const VERSION = 'hidro-552797ab2322';
+const VERSION = 'hidro-edca77e5acf7';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
